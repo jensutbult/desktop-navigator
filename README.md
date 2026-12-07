@@ -2,6 +2,8 @@
 
 A macOS 27 menu bar app that names your desktops (Spaces) and lets you switch between them.
 
+<img src="docs/screenshot.png" alt="Desktop Navigator's menu: the menu bar shows &quot;Garmin&quot;, and the open menu lists the named desktops with Garmin checked" width="362">
+
 - The menu bar shows the name of the current desktop, e.g. **Webbing** (or **Desktop 3** if unnamed).
   On a full-screen app space it shows the app's name.
 - The menu lists all desktops with a check mark on the current one. Click one — or press **1–9**
