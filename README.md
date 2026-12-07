@@ -94,3 +94,7 @@ menu bar utilities. A future macOS update could break detection.
 | `scripts/make-icon.sh` | Regenerates `Resources/AppIcon.icns` from the artwork |
 
 To change the icon, replace `Resources/AppIconSource.png` and run `scripts/make-icon.sh`.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
