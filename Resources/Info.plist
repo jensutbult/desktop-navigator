@@ -6,6 +6,8 @@
 	<string>en</string>
 	<key>CFBundleExecutable</key>
 	<string>DesktopNavigator</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
 	<key>CFBundleIdentifier</key>
 	<string>app.desktopnavigator.DesktopNavigator</string>
 	<key>CFBundleInfoDictionaryVersion</key>
